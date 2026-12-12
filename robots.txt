@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jcleaner.jglapps.com/sitemap.xml
