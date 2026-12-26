@@ -1,0 +1,146 @@
+/* J Cleaner: ajustes sobre la hoja común de los sitios de JGL Apps. */
+.center { text-align: center; margin-left: auto; margin-right: auto; }
+.actions.center { justify-content: center; }
+p.note.center { max-width: 760px; margin-top: 18px; }
+.section.choose { padding-top: 56px; }
+.section.choose .editions { margin-top: 0; }
+.edition .actions { align-items: center; gap: 18px; }
+.btn svg { width: 16px; height: 16px; margin-right: 8px; }
+.btn-donate svg { margin-right: 0; }
+.btn-paypal, .btn-paypal:hover { background: #ffc439; color: #111; }
+
+/* Tablas: la columna de J Cleaner resaltada, y desplazamiento lateral en pantallas angostas. */
+.table-wrap.vs-wrap { max-width: 1040px; }
+.compare.jc th:nth-child(3), .compare.jc td:nth-child(3) { color: inherit; }
+.compare.jc thead th { color: var(--text); }
+.compare.jc td { vertical-align: top; }
+.compare.vs { min-width: 640px; }
+.compare.vs th:nth-child(2), .compare.vs td:nth-child(2) { background: color-mix(in srgb, var(--accent) 9%, transparent); color: var(--accent); font-weight: 600; }
+.compare td.y { color: var(--accent); font-weight: 700; }
+.compare td.n { color: var(--muted); opacity: 0.6; }
+
+.mac-shot { max-width: 900px; margin: 48px auto 0; }
+.mac-shot img { width: 100%; border-radius: 16px; box-shadow: var(--shadow); }
+
+/* La sección de iPhone y iPad tiene su propio color para que no se confunda con la de Mac. */
+#ios { --accent: #7c4dff; }
+@media (prefers-color-scheme: dark) { #ios { --accent: #a98bff; } }
+#ios { border-top: 6px solid var(--accent); }
+#mac { border-top: 6px solid var(--accent); }
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 250px)); justify-content: center; gap: 32px; margin-top: 48px; }
+.phones figure { margin: 0; }
+.phones img { width: 100%; border-radius: 32px; box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--line); }
+.phones figcaption { text-align: center; font-size: 13px; color: var(--muted); margin-top: 12px; }
+@media (max-width: 700px) { .phones { grid-template-columns: minmax(0, 250px); } }
+
+.sha code { overflow-wrap: anywhere; }
+.donate-card { max-width: 640px; margin: 56px auto 0; text-align: center; background: var(--bg); border-radius: 28px; padding: 36px 28px; }
+.donate-card p { color: var(--muted); margin-top: 8px; }
+.donate-card .actions { margin-top: 20px; }
+.doc-faq { max-width: 760px; }
+.doc-faq h2 { text-align: center; margin-bottom: 24px; }
+
+@media (max-width: 480px) { .nav-end .btn:not(.btn-donate) { display: inline-flex; } .brand span { display: none; } }
+@media (max-width: 900px) { .section.choose .editions { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .section.choose .edition { padding: 32px 24px; } .edition .actions { flex-wrap: wrap; } }
+
+/* Ícono de JGL Apps a la izquierda, igual que en jplus2.com: lleva a jglapps.com. */
+.jgl-home{display:inline-flex;flex:none;align-items:center;margin-right:-12px;line-height:0}
+.jgl-home img{width:28px;height:28px;border-radius:7px;display:block}
+.jgl-home:hover{text-decoration:none;opacity:.85}
+.jgl-home:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:7px}
+
+/* Novedades */
+.rel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; align-items: start; }
+.rel-col { background: var(--bg-alt); border-radius: 28px; padding: 32px 28px; }
+.rel-col h3 { font-size: 24px; letter-spacing: -0.01em; }
+.rel-col.ios { --accent: #7c4dff; }
+.rel-tag { color: var(--accent); font-weight: 600; font-size: 14px; margin: 6px 0 20px; }
+.rel { background: var(--card); border-radius: 18px; padding: 20px 22px; margin-top: 12px; }
+.rel-ver { font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+.rel h4 { font-size: 18px; margin: 4px 0 8px; }
+.rel ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.rel li + li { margin-top: 5px; }
+@media (max-width: 900px) { .rel-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Videos */
+.video-card { margin: 48px auto 0; max-width: 900px; }
+.video-card video { width: 100%; height: auto; display: block; border-radius: 18px; background: #05060f; box-shadow: var(--shadow); }
+.video-card figcaption { text-align: center; font-size: 14px; color: var(--muted); margin-top: 14px; }
+.video-card.ios-video { max-width: 300px; }
+.video-card.ios-video video { border-radius: 36px; }
+
+/* Galerías */
+.gallery { display: grid; gap: 28px; margin-top: 32px; }
+.gallery.mac-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery.ios-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 40px; }
+.shot { margin: 0; }
+.shot a { display: block; }
+.shot img { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: 0 18px 44px -22px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--line); transition: transform 0.25s ease; }
+.ios-gallery .shot img { border-radius: 26px; }
+.shot a:hover img { transform: translateY(-3px); }
+.shot figcaption { margin-top: 12px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.shot figcaption strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 2px; }
+@media (max-width: 1000px) { .gallery.mac-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gallery.ios-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .gallery.mac-gallery { grid-template-columns: minmax(0, 1fr); } .gallery.ios-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+
+/* Guías paso a paso */
+.flow-head { margin-top: 56px; font-size: 26px; letter-spacing: -0.01em; padding-left: 14px; border-left: 5px solid var(--accent); }
+.flow-head.ios { border-left-color: #7c4dff; }
+.flows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 24px; }
+.flow { background: var(--card); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; }
+.flow h4 { font-size: 18px; display: flex; gap: 12px; align-items: center; }
+.flow-n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--btn-text); display: grid; place-items: center; font-size: 14px; font-weight: 700; }
+.flow.ios .flow-n { background: #7c4dff; color: #fff; }
+.flow ol { margin: 16px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; line-height: 1.5; flex: 1; }
+.flow li + li { margin-top: 8px; }
+.flow li::marker { color: var(--accent); font-weight: 700; }
+.flow-result { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; color: var(--text); }
+@media (max-width: 1000px) { .flows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .flows { grid-template-columns: minmax(0, 1fr); } }
+
+/* Teléfono: la primera columna queda fija y una sombra avisa que hay más columnas */
+@media (max-width: 760px) {
+  .table-wrap { --cell: var(--bg); background: linear-gradient(to left, var(--cell) 30%, transparent) 100% 0 / 40px 100% no-repeat local, radial-gradient(farthest-side at 100% 50%, rgba(128,128,128,0.45), transparent) 100% 0 / 16px 100% no-repeat scroll; }
+  .alt .table-wrap { --cell: var(--bg-alt); }
+  .table-wrap .compare tr > :first-child { position: sticky; left: 0; z-index: 1; background: var(--cell); box-shadow: 1px 0 0 var(--line); }
+}
+
+/* Contraste AA: en modo oscuro el texto blanco va sobre un azul más profundo */
+@media (prefers-color-scheme: dark) {
+  .btn:not(.btn-ghost):not(.btn-donate):not(.btn-soon):not(.btn-paypal), .skip, .soon-badge, .ftab[aria-selected="true"], .thanks-steps li::before, .flow-n, .nav-js .nav.open .nav-links a.menu-only { background-color: #0071e3; color: #fff; }
+}
+@media (prefers-color-scheme: light) { .lang-toggle a, .lang-toggle span:not(.on) { color: #55555a; } }
+.rel-col.ios .rel-tag, .rel-col.ios .rel-ver { color: #6a3de8; }
+@media (prefers-color-scheme: dark) { .rel-col.ios .rel-tag, .rel-col.ios .rel-ver { color: #a98bff; } }
+@media (prefers-color-scheme: light) { .platform:not(.ios) .compare.vs th:nth-child(2), .platform:not(.ios) .compare.vs td:nth-child(2) { color: #0055ad; } }
+
+/* Contenido plegable: novedades, guías y fichas */
+details.rel > summary, details.flow > summary, details.more > summary { cursor: pointer; }
+details.rel > summary { list-style: none; position: relative; padding-right: 28px; }
+details.flow > summary { list-style: none; position: relative; padding-right: 28px; }
+details.rel > summary::-webkit-details-marker, details.flow > summary::-webkit-details-marker { display: none; }
+details.rel > summary::after, details.flow > summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 22px; color: var(--muted); }
+details.rel[open] > summary::after, details.flow[open] > summary::after { content: "\2212"; }
+details.rel > summary h4 { margin-bottom: 0; }
+details.rel[open] > summary h4 { margin-bottom: 8px; }
+.rel-ver { display: block; margin: 0; }
+.flows { align-items: start; }
+details.flow { display: block; }
+details.more { margin-top: 28px; }
+details.more > summary { text-align: center; color: var(--accent); font-weight: 600; padding: 12px; }
+details.more > .tiles { margin-top: 16px; }
+
+/* Teléfono: las galerías se recorren de lado; la siguiente captura asoma */
+@media (max-width: 640px) {
+  .gallery.mac-gallery, .gallery.ios-gallery { display: flex; align-items: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 12px; }
+  .gallery > * { scroll-snap-align: start; flex: 0 0 85%; min-width: 0; }
+  .gallery.ios-gallery > * { flex-basis: 62%; }
+}
+.faq-fold details { border-bottom: 1px solid var(--line); }
+.faq-fold summary { cursor: pointer; list-style: none; position: relative; padding: 14px 28px 14px 0; font-weight: 600; }
+.faq-fold summary::-webkit-details-marker { display: none; }
+.faq-fold summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 22px; font-weight: 400; color: var(--muted); }
+.faq-fold details[open] > summary::after { content: "\2212"; }
+.faq-fold p { margin: 0 0 14px; color: var(--muted); }
+@media (prefers-color-scheme: light) { .platform.ios .compare.vs th:nth-child(2), .platform.ios .compare.vs td:nth-child(2) { color: #6a3de8; } }
